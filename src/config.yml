@@ -1,0 +1,18 @@
+feature_window: 10
+n_estimators: 200
+contamination: 0.05
+n_pca_components: 10
+classifier: xgboost
+# Augmentation parameters (reduced to avoid masking fault signals)
+noise_level: 0.005
+drift_rate: 0.0001
+missing_rate: 0.005
+spike_rate: 0.002
+stuck_rate: 0.001
+# Monitoring
+monitor_window: 100
+psi_threshold: 0.2
+far_threshold: 0.10
+# Cost model (USD)
+cost_false_alarm: 200
+cost_missed_fault: 5000   
